@@ -5,9 +5,9 @@
 **Free Windows Anti-Detect Browser Profile Manager**  
 *Powered by **Camoufox** & **Chromium** · Built by **NOVOZZO** / **KAVINDU IT SOLUTION***
 
-[![Download Latest Release](https://img.shields.io/badge/DOWNLOAD-NovoAnti_v2.6.0-000000?style=for-the-badge&logo=windows&logoColor=00FF41)](https://github.com/novozzo1/NovoAnti/releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/DOWNLOAD-NovoAnti_v2.7.0-000000?style=for-the-badge&logo=windows&logoColor=00FF41)](https://github.com/novozzo1/NovoAnti/releases/latest)
 [![Platform](https://img.shields.io/badge/PLATFORM-Windows_10%2F11_x64-000000?style=for-the-badge&logo=windows11&logoColor=FFB000)](https://github.com/novozzo1/NovoAnti/releases/latest)
-[![Languages](https://img.shields.io/badge/UI-English_%7C_%E0%B7%83%E0%B7%92%E0%B6%82%E0%B7%84%E0%B6%BD-000000?style=for-the-badge&logoColor=00FF41)](https://github.com/novozzo1/NovoAnti/releases/latest)
+[![Languages](https://img.shields.io/badge/UI-13_Languages-000000?style=for-the-badge&logoColor=00FF41)](https://github.com/novozzo1/NovoAnti/releases/latest)
 
 </div>
 
@@ -23,7 +23,8 @@
 - **Proxy & Geo Alignment** — HTTP / SOCKS5 proxy support with IP, timezone, and locale checking.
 - **Cookie & Profile Portability** — Import/export cookies (JSON & Netscape `cookies.txt`) and profiles.
 - **Local AI Integration (MCP)** — Connect Claude Desktop, Cursor, or VS Code to automate profiles locally.
-- **Bilingual UI** — Instant switching between **English** and **සිංහල (Sinhala)**.
+- **13 Supported Languages** — Switch instantly between **English**, **සිංහල (Sinhala)**, **தமிழ் (Tamil)**, **हिन्दी (Hindi)**, **Español**, **Français**, **Deutsch**, **Português**, **Русский**, **中文 (简体)**, **日本語**, **العربية**, and **Tiếng Việt**.
+- **Signed In-App Updates** — Built-in update checker verifies Ed25519-signed manifests and SHA-256 checksums before updating.
 
 ---
 
@@ -34,7 +35,7 @@
 3. *(Optional)* Verify `NovoAnti.exe` SHA-256 against [`SHA256SUMS.txt`](./SHA256SUMS.txt):
    ```powershell
    Get-FileHash .\NovoAnti.exe -Algorithm SHA256
-   # Expected: 8C90986F71F64556C9BE7A2139F21B81A70201E715F925208D535582A7F4A4B5
+   # Expected (v2.7.0): CDBF4DC3203618AD1A7F537EB4668F9A3B8954935C6E150C12A8ABD44B1047BC
    ```
 4. Double-click **`NovoAnti.exe`** to launch.
    - Profiles, browser data, and logs are stored locally next to `NovoAnti.exe` (`profiles.json`, `camoufox_data/`, `logs/`).
