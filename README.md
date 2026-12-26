@@ -43,7 +43,7 @@
 
 ---
 
-## License & Attribution
+## Credits & License
 
-- Built on top of the MIT-licensed [FoxProfile](https://github.com/chienbm98/foxprofile) project.
-- See [LICENSE](./LICENSE) and [THIRD_PARTY_LICENSES.txt](./THIRD_PARTY_LICENSES.txt) for complete open-source and font license notices.
+- **Core Foundation & Attribution**: **NovoAnti** is built upon and improves the open-source **[FoxProfile](https://github.com/chienbm98/foxprofile)** project by **[@chienbm98](https://github.com/chienbm98)** (MIT License). Huge credit and thanks to FoxProfile for the underlying browser profile architecture and resources, which NovoAnti builds on with a custom terminal UI, English & සිංහල (Sinhala) localization, custom branding, and packaged Windows distribution.
+- **License Notices**: See [LICENSE](./LICENSE) and [THIRD_PARTY_LICENSES.txt](./THIRD_PARTY_LICENSES.txt) for complete MIT and font license notices.
